@@ -6,6 +6,13 @@ maintains it.
 
 If AGENTS.local.md exists, read it too: the maintainer's local rules.
 
+## Magnus's fork (`Mharlin/herdr-app`)
+
+This checkout is Magnus's fork of upstream (`herdrdev/herdr-app`, remote `origin`; the fork is remote `fork`). These rules are fork-only and never go upstream.
+
+- Open PRs against the fork (`gh pr create --repo Mharlin/herdr-app --base master`). Never open a PR against upstream unless Magnus explicitly says so. When he does, cut the branch from `origin/master` and include only the fix wanted upstream: never this section, `docs/adr/` or any other fork-only file.
+- Decisions that touch Herdr config, chief-of-staff (COS, devbox, `mharlin/chief-of-staff`) or in-the-loop (ITL, laptop, `recfut/in-the-loop`) get an ADR in `docs/adr/`, in the same branch as the change. Read `docs/adr/README.md` and `template.md`. Every ADR lists what changes on the Herdr side, in COS and in ITL, with exact contracts; ITL is unreachable from the devbox, so never rely on it as the only description.
+
 ## Compatibility
 
 Preserve compatibility with released versions and installed user data.
